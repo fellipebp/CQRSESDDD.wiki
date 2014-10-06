@@ -7,3 +7,7 @@ http://www.cqrs.nu/Faq/domain-driven-design
 http://www.cqrs.nu/Faq/command-query-responsibility-segregation
 http://www.cqrs.nu/Faq/event-sourcing
 http://www.agileandart.com/2010/07/16/ddd-introducao-a-domain-driven-design/
+
+
+Link do livro Domain-Driven Design de Eric Evans :
+http://www-public.int-evry.fr/~gibson/Teaching/CSC7322/ReadingMaterial/Evans03.pdf
