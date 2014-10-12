@@ -2,6 +2,7 @@ Welcome to the CQRSESDDD wiki!
 
 
 Links interessantes: 
+
 http://www.kenneth-truyers.net/2013/12/05/introduction-to-domain-driven-design-cqrs-and-event-sourcing/
 
 http://www.cqrs.nu/Faq/domain-driven-design
@@ -15,4 +16,5 @@ http://www.agileandart.com/2010/07/16/ddd-introducao-a-domain-driven-design/
 
 
 Link do livro Domain-Driven Design de Eric Evans :
+
 http://www-public.int-evry.fr/~gibson/Teaching/CSC7322/ReadingMaterial/Evans03.pdf
