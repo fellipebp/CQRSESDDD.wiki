@@ -18,3 +18,7 @@ http://www.agileandart.com/2010/07/16/ddd-introducao-a-domain-driven-design/
 Link do livro Domain-Driven Design de Eric Evans :
 
 http://www-public.int-evry.fr/~gibson/Teaching/CSC7322/ReadingMaterial/Evans03.pdf
+
+
+Aplicação CargoTracker(JEE) em resposta a Eric Evans :
+https://java.net/projects/cargotracker/pages/Home
