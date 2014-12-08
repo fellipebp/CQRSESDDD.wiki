@@ -25,3 +25,12 @@ https://java.net/projects/cargotracker/pages/Home
 
 Artigo interessante:
 http://recipp.ipp.pt/bitstream/10400.22/2690/1/DM_CarlosFerreira_2012_MEI.pdf
+
+Frameworks
+
+Axon: 
+http://www.axonframework.org/
+
+Jdon:
+http://en.jdon.com/
+
