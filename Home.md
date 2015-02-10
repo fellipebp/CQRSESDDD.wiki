@@ -23,8 +23,11 @@ http://www-public.int-evry.fr/~gibson/Teaching/CSC7322/ReadingMaterial/Evans03.p
 Aplicação CargoTracker(JEE) em resposta a Eric Evans :
 https://java.net/projects/cargotracker/pages/Home
 
-Artigo interessante:
+Artigos:
 http://recipp.ipp.pt/bitstream/10400.22/2690/1/DM_CarlosFerreira_2012_MEI.pdf
+
+http://www.teses.usp.br/teses/disponiveis/55/55134/tde-24032009-192923/en.php
+
 
 Frameworks
 
