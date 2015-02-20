@@ -34,6 +34,12 @@ http://www.udidahan.com/wp-content/uploads/Clarified_CQRS.pdf
 
 https://cqrs.files.wordpress.com/2010/11/cqrs_documents.pdf
 
+http://www.univale.com.br/unisite/mundo-j/artigos/41Domaindrive.pdf
+
+http://www.ailtonsousa.com.br/wp-content/uploads/2014/07/O-que-%C3%A9-DDD-Domain-Driven-Design.pdf
+
+https://engenhariadesoftwareunifacs2013.files.wordpress.com/2014/02/design-dirigido-ao-dominio.pdf
+
 Frameworks
 
 Axon: 
