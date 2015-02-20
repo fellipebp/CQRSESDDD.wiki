@@ -30,6 +30,9 @@ http://www.teses.usp.br/teses/disponiveis/55/55134/tde-24032009-192923/en.php
 
 http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4864802&fileOId=4864803
 
+http://www.udidahan.com/wp-content/uploads/Clarified_CQRS.pdf
+
+https://cqrs.files.wordpress.com/2010/11/cqrs_documents.pdf
 
 Frameworks
 
