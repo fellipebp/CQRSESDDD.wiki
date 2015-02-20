@@ -28,6 +28,8 @@ http://recipp.ipp.pt/bitstream/10400.22/2690/1/DM_CarlosFerreira_2012_MEI.pdf
 
 http://www.teses.usp.br/teses/disponiveis/55/55134/tde-24032009-192923/en.php
 
+http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4864802&fileOId=4864803
+
 
 Frameworks
 
