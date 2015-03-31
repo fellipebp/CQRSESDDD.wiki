@@ -13,7 +13,7 @@ http://www.cqrs.nu/Faq/event-sourcing
 
 http://www.agileandart.com/2010/07/16/ddd-introducao-a-domain-driven-design/
 
-http://www.cqrsinfo.com/
+
 
 
 
