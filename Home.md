@@ -13,7 +13,11 @@ http://www.cqrs.nu/Faq/event-sourcing
 
 http://www.agileandart.com/2010/07/16/ddd-introducao-a-domain-driven-design/
 
+https://github.com/eventstore/eventstore/wiki/Event-Sourcing-Basics
 
+https://msdn.microsoft.com/en-us/library/jj591559.aspx
+
+https://cqrs.wordpress.com/documents/cqrs-and-event-sourcing-synergy/
 
 
 
