@@ -19,6 +19,7 @@ https://msdn.microsoft.com/en-us/library/jj591559.aspx
 
 https://cqrs.wordpress.com/documents/cqrs-and-event-sourcing-synergy/
 
+http://www.jayway.com/2013/03/08/aggregates-event-sourcing-distilled/
 
 
 Link do livro Domain-Driven Design de Eric Evans :
