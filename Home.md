@@ -21,6 +21,18 @@ https://cqrs.wordpress.com/documents/cqrs-and-event-sourcing-synergy/
 
 http://www.jayway.com/2013/03/08/aggregates-event-sourcing-distilled/
 
+http://danielwhittaker.me/2014/11/15/aggregate-root-cqrs-event-sourcing/
+
+http://www.devmedia.com.br/cqrs-um-modelo-para-aplicacoes-escalaveis/29844
+
+https://github.com/cer/event-sourcing-examples/wiki/DeveloperGuide
+
+http://krasserm.blogspot.com.br/2011/11/building-event-sourced-web-application.html
+
+https://cqrs.wordpress.com/documents/building-event-storage/
+
+http://blog.zilverline.com/2012/07/30/simple-event-sourcing-redis-event-store-part-3/
+
 
 Link do livro Domain-Driven Design de Eric Evans :
 
