@@ -33,6 +33,8 @@ https://cqrs.wordpress.com/documents/building-event-storage/
 
 http://blog.zilverline.com/2012/07/30/simple-event-sourcing-redis-event-store-part-3/
 
+http://blog.xebia.com/wp-content/uploads/2009/11/DDD-Erik-Rozendaal.pdf
+
 
 Link do livro Domain-Driven Design de Eric Evans :
 
