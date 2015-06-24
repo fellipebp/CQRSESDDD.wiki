@@ -59,6 +59,8 @@ http://www.univale.com.br/unisite/mundo-j/artigos/41Domaindrive.pdf
 
 https://engenhariadesoftwareunifacs2013.files.wordpress.com/2014/02/design-dirigido-ao-dominio.pdf
 
+http://www.codeboys.nl/white-paper.pdf
+
 Frameworks
 
 Axon: 
