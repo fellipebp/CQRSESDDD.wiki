@@ -35,6 +35,8 @@ http://blog.zilverline.com/2012/07/30/simple-event-sourcing-redis-event-store-pa
 
 http://blog.xebia.com/wp-content/uploads/2009/11/DDD-Erik-Rozendaal.pdf
 
+http://www.infoq.com/interviews/kleppmann-data-infrastructure-logs-crdt? utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+
 
 Link do livro Domain-Driven Design de Eric Evans :
 
