@@ -61,6 +61,11 @@ https://engenhariadesoftwareunifacs2013.files.wordpress.com/2014/02/design-dirig
 
 http://www.codeboys.nl/white-paper.pdf
 
+Sobre imutabilidade : http://romefort.net/the-immutable-stack-part-1/
+
+
+
+
 Frameworks
 
 Axon: 
