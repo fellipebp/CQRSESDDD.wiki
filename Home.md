@@ -37,6 +37,7 @@ http://blog.xebia.com/wp-content/uploads/2009/11/DDD-Erik-Rozendaal.pdf
 
 http://www.infoq.com/interviews/kleppmann-data-infrastructure-logs-crdt? utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 
+http://hibernate.org/orm/what-is-an-orm/
 
 Link do livro Domain-Driven Design de Eric Evans :
 
