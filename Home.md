@@ -63,6 +63,8 @@ https://engenhariadesoftwareunifacs2013.files.wordpress.com/2014/02/design-dirig
 
 http://www.codeboys.nl/white-paper.pdf
 
+http://www.odbms.org/wp-content/uploads/2013/11/023.01-Shusman-The-Impedance-Mismatch-2002.pdf
+
 Sobre imutabilidade : http://romefort.net/the-immutable-stack-part-1/
 
 
