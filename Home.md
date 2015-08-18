@@ -66,6 +66,8 @@ http://www.codeboys.nl/white-paper.pdf
 
 http://www.odbms.org/wp-content/uploads/2013/11/023.01-Shusman-The-Impedance-Mismatch-2002.pdf
 
+http://www.intersystems.com/assets/sites/5/Mismatch-4b350babf1f1349cdc585aa73a761dac.pdf
+
 Sobre imutabilidade : http://romefort.net/the-immutable-stack-part-1/
 
 
